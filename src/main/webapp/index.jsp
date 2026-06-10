@@ -1,13 +1,13 @@
 <html>
 <head>
-<title>DigiBrooch DevOps Demo</title>
+<title>DigiBroch DevOps Project</title>
 </head>
 
 <body>
 
-<h1>Java Web Application</h1>
+<h1>Welcome to DigiBroch DevOps CI/CD Project</h1>
 
-<a href="hello">Click Here</a>
+<h2>Application deployed successfully through Jenkins Pipeline</h2>
 
 </body>
 </html>

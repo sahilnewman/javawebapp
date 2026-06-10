@@ -1,19 +1,29 @@
-package com.digibrooch;
+<html>
+<head>
+<title>DigiBroch DevOps Project</title>
+</head>
 
-import java.io.IOException;
+<body>
+
+<h1>Welcome to DigiBroch DevOps CI/CD Project</h1>
+
+<h2>Application deployed successfully through Jenkins Pipeline</h2>
+
+</body>
+</html>package com.digibroch;
+
+import java.io.*;
 import javax.servlet.*;
 import javax.servlet.http.*;
 
 public class HelloServlet extends HttpServlet {
 
-    protected void doGet(HttpServletRequest request,
-                         HttpServletResponse response)
-                         throws ServletException, IOException {
+    public void doGet(HttpServletRequest req,
+                      HttpServletResponse res)
+            throws IOException {
 
-        response.setContentType("text/html");
+        PrintWriter out = res.getWriter();
 
-        response.getWriter().println(
-            "<h1>Welcome to DigiBrooch DevOps Project</h1>"
-        );
+        out.println("Hello DevOps World");
     }
 }
